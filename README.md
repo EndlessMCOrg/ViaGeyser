@@ -4,6 +4,10 @@
 [![Discord](https://img.shields.io/discord/613163671870242838.svg?color=%237289da&label=discord)](https://discord.gg/geysermc)
 [![Crowdin](https://badges.crowdin.net/e/51361b7f8a01644a238d0fe8f3bddc62/localized.svg)](https://translate.geysermc.org/)
 
+> **Fork notice:** This repository is a Fork/mirror of [GeyserMC/Geyser](https://github.com/GeyserMC/Geyser) maintained by EndlessMCOrg. The upstream MIT license and copyright notices (© 2019-2026 GeyserMC) are retained unchanged; see [LICENSE](LICENSE). The `main` branch tracks upstream Geyser, while the `feature/legacy-1.21` branch adds Bedrock 1.21.x legacy compatibility (Bedrock 1.21.0 through 1.21.132 item/block remapping and registry data). See branch history for details.
+
+> **Submodule notices:** The pinned `GeyserMC/mappings` submodule is licensed by GeyserMC under the MIT license (see its upstream LICENSE/README; GeyserMC licenses only original work and does not relicense Minecraft/Mojang/Microsoft material). The `GeyserMC/languages` submodule contains localizations maintained by GeyserMC via Crowdin; the upstream repository has no standalone LICENSE file, so refer to upstream GeyserMC terms before redistributing. Both submodules are fetched from GeyserMC upstream repositories.
+
 Geyser is a bridge between Minecraft: Bedrock Edition and Minecraft: Java Edition, closing the gap from those wanting to play true cross-platform.
 
 Geyser is an [Open Collaboration](https://opencollaboration.dev/) project.
